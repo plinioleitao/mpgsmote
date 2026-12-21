@@ -1,0 +1,42 @@
+{
+  "run_id": "param_01_referencia_nominal_20261221_085425_667308",
+  "configuracao": "param_01_referencia.py",
+  "inicio_fim_aproximado": "2026-12-21T10:29:39",
+  "cenarios_executados": [
+    "nominal"
+  ],
+  "n_registros": 48603,
+  "features": [
+    "Age_recode_with_1_year_olds",
+    "Sex",
+    "Race_recode_White_Black_Other",
+    "Histologic_Type_ICD_O_3",
+    "Grade_Recode_thru_2017",
+    "Primary_Site",
+    "Derived_AJCC_T_7th_ed_2010_2015",
+    "Derived_AJCC_N_7th_ed_2010_2015",
+    "CS_tumor_size_2004_2015",
+    "CEA_Pretreatment_Interpretation_Recode_2010",
+    "Tumor_Deposits_Recode_2010",
+    "Marital_status_at_diagnosis"
+  ],
+  "mapeamento_nomes_features": {
+    "Age recode with <1 year olds": "Age_recode_with_1_year_olds",
+    "Sex": "Sex",
+    "Race recode (White, Black, Other)": "Race_recode_White_Black_Other",
+    "Histologic Type ICD-O-3": "Histologic_Type_ICD_O_3",
+    "Grade Recode (thru 2017)": "Grade_Recode_thru_2017",
+    "Primary Site": "Primary_Site",
+    "Derived AJCC T, 7th ed (2010-2015)": "Derived_AJCC_T_7th_ed_2010_2015",
+    "Derived AJCC N, 7th ed (2010-2015)": "Derived_AJCC_N_7th_ed_2010_2015",
+    "CS tumor size (2004-2015)": "CS_tumor_size_2004_2015",
+    "CEA Pretreatment Interpretation Recode (2010+)": "CEA_Pretreatment_Interpretation_Recode_2010",
+    "Tumor Deposits Recode (2010+)": "Tumor_Deposits_Recode_2010",
+    "Marital status at diagnosis": "Marital_status_at_diagnosis"
+  },
+  "target_distribution": {
+    "0": 42101,
+    "1": 6502
+  },
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]"
+}

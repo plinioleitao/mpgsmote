@@ -1,0 +1,2 @@
+# Piloto: executa somente a configuração de referência deste cenário.
+../../parametros/nominal/param_01_referencia.py

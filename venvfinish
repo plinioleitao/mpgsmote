@@ -1,0 +1,8 @@
+#!/bin/bash
+
+set -e
+
+deactivate
+
+echo "... .venv has been deactivated !"
+

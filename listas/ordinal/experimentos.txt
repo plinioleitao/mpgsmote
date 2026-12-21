@@ -1,0 +1,4 @@
+# Uma configuração por linha. Cada configuração produz uma pasta própria em resultados/.
+../../parametros/ordinal/param_01_referencia.py
+../../parametros/ordinal/param_02_conservadora.py
+../../parametros/ordinal/param_03_exploratoria.py

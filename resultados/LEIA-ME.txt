@@ -1,0 +1,2 @@
+Os resultados de cada arquivo de parâmetros serão gravados em uma pasta exclusiva.
+As pastas serão criadas pelo run_MPG.py; esta pasta permanece vazia até a execução.

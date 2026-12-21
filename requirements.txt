@@ -1,0 +1,12 @@
+numpy>=1.26,<3
+pandas>=2.1,<4
+scipy>=1.11
+scikit-learn>=1.4,<2
+imbalanced-learn>=0.12,<1
+kmodes>=0.12
+matplotlib>=3.8
+seaborn>=0.13
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2
+pytest>=8.0
